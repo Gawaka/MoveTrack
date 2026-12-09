@@ -8,6 +8,24 @@ The project focuses on component-based architecture, state management, cloud dat
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://move-track-seven.vercel.app)
 
+## 📸 Screenshots
+
+### Authentication & Workout Setup
+
+<p align="center">
+  <img src="./screenshots/login.png" width="30%" alt="Authentication" />
+  <img src="./screenshots/dashboard.png" width="30%" alt="Dashboard" />
+  <img src="./screenshots/workout-setup.png" width="30%" alt="Workout Setup" />
+</p>
+
+### Workout Tracking & Statistics
+
+<p align="center">
+  <img src="./screenshots/exercises.png" width="30%" alt="Exercise Catalog" />
+  <img src="./screenshots/active-workout.png" width="30%" alt="Active Workout" />
+  <img src="./screenshots/profile.png" width="30%" alt="Profile and Statistics" />
+</p>
+
 ## 🛠 Tech Stack
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
